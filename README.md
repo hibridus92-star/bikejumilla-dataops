@@ -1,8 +1,8 @@
-# 🚴‍♂️ BikeJumilla DataOps (Odoo 18)
+#  BikeJumilla DataOps (Odoo 18)
 
 Módulo de consulta, informes y automatización de datos para **BikeJumilla Distribución, S.L.**, desarrollado como práctica del módulo de *Sistemas de Gestión Empresarial* (2º DAM).
 
-## 📋 Descripción del Proyecto
+##  Descripción del Proyecto
 
 Este proyecto implementa una capa de **DataOps** sobre Odoo 18 Community, transformando los datos almacenados en el ERP en información útil para la toma de decisiones. 
 
@@ -32,7 +32,7 @@ El módulo incluye:
 - **Python 3**
 - **XML (QWeb)**
 
-## 🚀 Instalación y Despliegue
+## Instalación y Despliegue
 
 1. Clona este repositorio:
    ```bash
