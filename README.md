@@ -13,7 +13,7 @@ El módulo incluye:
 - **Exportación de datos**: a formatos Excel/CSV desde el propio ERP.
 - **Automatización (Cron)**: extracción periódica de indicadores y almacenamiento en un modelo de *Snapshots*.
 
-  ## 📸 Capturas de Pantalla
+  ## Capturas de Pantalla
 
 | Analizador Comercial | Informe PDF |
 | :---: | :---: |
@@ -25,7 +25,7 @@ El módulo incluye:
 | <img src="https://raw.githubusercontent.com/hibridus92-star/bikejumilla-dataops/refs/heads/main/%7B5F6B790A-9E54-4CE9-8B5D-E765D34AB102%7D.png" width="400" /> | |
 | *Medición de tiempos ORM* | |
 
-## 🛠️ Tecnologías Utilizadas
+## Tecnologías Utilizadas
 - **Odoo 18 Community**
 - **PostgreSQL 15**
 - **Docker / Docker Compose**
